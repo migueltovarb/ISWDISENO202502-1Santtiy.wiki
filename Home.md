@@ -1,4 +1,4 @@
-# Sistema de Gestión de Talleres Educativos - Arquitectura
+# Sistema de Gestión de Talleres Educativos 
 
 ## Descripción General
 
