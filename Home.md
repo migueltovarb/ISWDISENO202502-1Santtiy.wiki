@@ -89,6 +89,3 @@ EduTaller es un sistema integral para la gestión de talleres y seminarios educa
 - Manejo de errores consistente
 - Diseño responsive
 
-## Diagramas
-
-Se incluirán diagramas UML de clases, diagrama de componentes y diagrama C4 de contexto.
