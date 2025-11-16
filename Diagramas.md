@@ -2,5 +2,6 @@
 
 ***
 ### Diagrama de clases: 
-![Diagrama de Clases](https://github.com/user-attachments/assets/d68dc75c-7a8c-47a5-a11b-d1c1e208556f)
+![Untitled (1)](https://github.com/user-attachments/assets/aff7064e-b71c-4aa9-bfac-d837e4eba1a2)
+
 
