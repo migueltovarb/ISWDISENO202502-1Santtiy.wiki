@@ -8,5 +8,6 @@
 
 
 ### Diagrama de contexto: 
-![Diagrama de contexto](https://github.com/user-attachments/assets/efe32708-6158-4a9a-9448-c488ab2e0dca)
+![Diagrama de contexto)](https://github.com/user-attachments/assets/fdeeee11-816a-44c2-aca4-eba1edafe9d3)
+
 
