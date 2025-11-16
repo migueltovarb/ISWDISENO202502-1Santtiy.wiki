@@ -22,6 +22,37 @@ EduTaller es un sistema integral para la gestión de talleres y seminarios educa
 - **HTTP Client**: Axios
 
 ***
+## Requerimientos del sistema: 
+### Requerimientos Funcionales (RQMF)
+RQMF01 – El sistema debe permitir el inicio de sesión y la generación de tokens JWT, así como la validación de dichos tokens para acceder a recursos protegidos.
+
+RQMF02 – El sistema debe permitir crear, editar, eliminar y publicar talleres o seminarios, incluyendo información como fechas, modalidad, instructores y estado.
+
+RQMF03 – El sistema debe permitir listar los talleres disponibles filtrando por estado, fechas o modalidad.
+
+RQMF04 – El sistema debe permitir buscar talleres mediante texto libre  y filtrar por modalidad (virtual/presencial).
+
+RQMF05 – zLos usuarios deben poder inscribirse; el sistema debe actualizar cupos disponibles y permitir cancelar o completar una inscripción.
+
+RQMF06 – El sistema debe procesar pagos mediante una estrategia simulada que determine probabilísticamente si un pago es exitoso o fallido.
+
+RQMF07 – El sistema debe generar certificados en formato PDF para los participantes que completan un taller y permitir su descarga y verificación.
+
+RQMF08 – El sistema debe permitir el almacenamiento, edición y eliminación de materiales asociados a cada taller, como documentos o enlaces.
+
+RQMF09 – El sistema debe restringir el acceso según roles (administrador, instructor, estudiante); por ejemplo, los instructores solo deben administrar sus propios talleres.
+
+### Requerimientos No Funcionales (RQMNF)
+RQMNF01 – El sistema debe implementar control de acceso basado en roles, almacenamiento seguro de contraseñas y configuración segura.
+
+RQMNF02 – Todos los datos enviados por el cliente deben ser validados, y los errores deben ser devueltos en un formato uniforme.
+
+RQMNF03 – La base de datos debe utilizar índices y consultas optimizadas, manteniendo restricciones como la unicidad del correo electrónico del usuario.
+
+RQMNF04 – El sistema debe seguir una arquitectura por capas, emplear interfaces, polimorfismo y patrones como Estrategia para pagos.
+
+RQMNF05 – El sistema debe capturar excepciones, devolver mensajes consistentes y permitir rastrear errores sin comprometer información sensible.
+***
 
 
 ## Modelo de Dominio
@@ -94,33 +125,3 @@ EduTaller es un sistema integral para la gestión de talleres y seminarios educa
 - Manejo de errores consistente
 - Diseño responsive
 
-## Requerimientos del sistema: 
-### Requerimientos Funcionales (RQMF)
-RQMF01 – El sistema debe permitir el inicio de sesión y la generación de tokens JWT, así como la validación de dichos tokens para acceder a recursos protegidos.
-
-RQMF02 – El sistema debe permitir crear, editar, eliminar y publicar talleres o seminarios, incluyendo información como fechas, modalidad, instructores y estado.
-
-RQMF03 – El sistema debe permitir listar los talleres disponibles filtrando por estado, fechas o modalidad.
-
-RQMF04 – El sistema debe permitir buscar talleres mediante texto libre  y filtrar por modalidad (virtual/presencial).
-
-RQMF05 – zLos usuarios deben poder inscribirse; el sistema debe actualizar cupos disponibles y permitir cancelar o completar una inscripción.
-
-RQMF06 – El sistema debe procesar pagos mediante una estrategia simulada que determine probabilísticamente si un pago es exitoso o fallido.
-
-RQMF07 – El sistema debe generar certificados en formato PDF para los participantes que completan un taller y permitir su descarga y verificación.
-
-RQMF08 – El sistema debe permitir el almacenamiento, edición y eliminación de materiales asociados a cada taller, como documentos o enlaces.
-
-RQMF09 – El sistema debe restringir el acceso según roles (administrador, instructor, estudiante); por ejemplo, los instructores solo deben administrar sus propios talleres.
-
-### Requerimientos No Funcionales (RQMNF)
-RQMNF01 – El sistema debe implementar control de acceso basado en roles, almacenamiento seguro de contraseñas y configuración segura.
-
-RQMNF02 – Todos los datos enviados por el cliente deben ser validados, y los errores deben ser devueltos en un formato uniforme.
-
-RQMNF03 – La base de datos debe utilizar índices y consultas optimizadas, manteniendo restricciones como la unicidad del correo electrónico del usuario.
-
-RQMNF04 – El sistema debe seguir una arquitectura por capas, emplear interfaces, polimorfismo y patrones como Estrategia para pagos.
-
-RQMNF05 – El sistema debe capturar excepciones, devolver mensajes consistentes y permitir rastrear errores sin comprometer información sensible.
