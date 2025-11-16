@@ -1,4 +1,4 @@
-# Sistema de Gestión de Talleres Educativos 
+# Sistema de Gestión de Talleres Educativos (EduTaller)
 
 ## Descripción General
 
