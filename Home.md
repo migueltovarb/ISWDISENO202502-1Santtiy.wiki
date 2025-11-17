@@ -29,15 +29,15 @@ EduTaller es un sistema integral para la gestión de talleres y seminarios educa
 
 | ID      | Nombre                                           | Descripción                                                                                                                                                      |
 |---------|--------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| RQMF01  | Autenticación de usuarios con JWT                | El sistema debe permitir el inicio de sesión y la generación de tokens JWT, así como la validación de dichos tokens para acceder a recursos protegidos.         |
-| RQMF02  | Gestión de talleres (CRUD y publicación)         | El sistema debe permitir crear, editar, eliminar y publicar talleres o seminarios, incluyendo información como fechas, modalidad, instructores y estado.        |
+| RQMF01  | Autenticación de usuarios                        | El sistema debe permitir el inicio de sesión y la generación de tokens JWT, así como la validación de dichos tokens para acceder a recursos protegidos.         |
+| RQMF02  | Gestión de talleres                              | El sistema debe permitir crear, editar, eliminar y publicar talleres o seminarios, incluyendo información como fechas, modalidad, instructores y estado.        |
 | RQMF03  | Consulta de talleres disponibles                 | El sistema debe permitir listar los talleres disponibles filtrando por estado, fechas o modalidad.                                                              |
 | RQMF04  | Búsqueda de talleres por texto y modalidad       | El sistema debe permitir buscar talleres mediante texto libre y filtrar por modalidad (virtual/presencial).                                                     |
 | RQMF05  | Gestión de inscripciones y cupos                 | Los usuarios deben poder inscribirse; el sistema debe actualizar cupos disponibles y permitir cancelar o completar una inscripción.                             |
 | RQMF06  | Procesamiento de pagos (simulado)                | El sistema debe procesar pagos mediante una estrategia simulada que determine probabilísticamente si un pago es exitoso o fallido.                              |
 | RQMF07  | Generación y validación de certificados          | El sistema debe generar certificados en formato PDF para los participantes que completan un taller y permitir su descarga y verificación.                       |
 | RQMF08  | Gestión de materiales de talleres                | El sistema debe permitir el almacenamiento, edición y eliminación de materiales asociados a cada taller, como documentos o enlaces.                             |
-| RQMF09  | Roles y permisos por perfil (RBAC)               | El sistema debe restringir el acceso según roles (administrador, instructor, estudiante); por ejemplo, los instructores solo deben administrar sus propios talleres. |
+| RQMF09  | Roles y permisos por perfil               | El sistema debe restringir el acceso según roles (administrador, instructor, estudiante); por ejemplo, los instructores solo deben administrar sus propios talleres. |
 
 ### Requerimientos No Funcionales (RQMNF)
 
