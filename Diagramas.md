@@ -9,7 +9,8 @@
 
 
 ## Diagrama de contexto: 
-![Diagrama de contexto)](https://github.com/user-attachments/assets/fdeeee11-816a-44c2-aca4-eba1edafe9d3)
+![Diagrama en blanco (4)](https://github.com/user-attachments/assets/76f244c2-d8f6-4db0-8439-01392d60ac5b)
+
 
 
 ***
