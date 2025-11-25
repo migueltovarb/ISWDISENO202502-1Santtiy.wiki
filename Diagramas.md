@@ -16,3 +16,8 @@
 
 ## Diagrama de componentes: 
 <img width="1394" height="960" alt="image" src="https://github.com/user-attachments/assets/948890b0-b1d7-4243-8579-e7b7177dcc79" />
+
+***
+
+Diagrama de despliegue: 
+<img width="854" height="596" alt="image" src="https://github.com/user-attachments/assets/464bb98e-a5ca-40c2-be84-bbfeaf46005c" />
