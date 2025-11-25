@@ -14,3 +14,4 @@
 ***
 
 ## Diagrama de componentes: 
+<img width="1394" height="960" alt="image" src="https://github.com/user-attachments/assets/948890b0-b1d7-4243-8579-e7b7177dcc79" />
