@@ -1,4 +1,4 @@
-## Diagramas
+#  Diagramas
 
 ***
 ### Diagrama de clases: 
@@ -7,7 +7,10 @@
 ***
 
 
-### Diagrama de contexto: 
+## Diagrama de contexto: 
 ![Diagrama de contexto)](https://github.com/user-attachments/assets/fdeeee11-816a-44c2-aca4-eba1edafe9d3)
 
 
+***
+
+## Diagrama de componentes: 
