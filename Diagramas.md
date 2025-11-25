@@ -2,7 +2,8 @@
 
 ***
 ### Diagrama de clases: 
-![Diagrama de clases](https://github.com/user-attachments/assets/aff7064e-b71c-4aa9-bfac-d837e4eba1a2)
+<img width="822" height="836" alt="image" src="https://github.com/user-attachments/assets/fac4364a-b4dd-475b-9ebd-2199a5c30622" />
+
 
 ***
 
