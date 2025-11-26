@@ -22,3 +22,7 @@
 
 ## Diagrama de despliegue: 
 <img width="854" height="596" alt="image" src="https://github.com/user-attachments/assets/464bb98e-a5ca-40c2-be84-bbfeaf46005c" />
+
+***
+### Diagrama de desarrollo: 
+<img width="670" height="825" alt="image" src="https://github.com/user-attachments/assets/1a85b0ee-c4f9-465f-9fc1-6fc77e8054da" />
