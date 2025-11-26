@@ -20,5 +20,5 @@
 
 ***
 
-Diagrama de despliegue: 
+## Diagrama de despliegue: 
 <img width="854" height="596" alt="image" src="https://github.com/user-attachments/assets/464bb98e-a5ca-40c2-be84-bbfeaf46005c" />
