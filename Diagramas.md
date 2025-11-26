@@ -25,4 +25,4 @@
 
 ***
 ### Diagrama de desarrollo: 
-<img width="670" height="825" alt="image" src="https://github.com/user-attachments/assets/1a85b0ee-c4f9-465f-9fc1-6fc77e8054da" />
+<img width="907" height="699" alt="image" src="https://github.com/user-attachments/assets/ea8ac16a-2e18-4a30-af67-ec8658be8d63" />
